@@ -270,9 +270,8 @@ manyCompassPoints = parseMany compass
 This is the essence of a **parser combinator**: a function that takes a simpler parser, and turns it into something more powerful!
  
 **Challenge:** you might notice that we've had to repeat the same pattern of "take first `char`, then apply some `Maybe` returning function to it" for both `digit` and `compass`. Can you simplify this with a single shared function?
- 
-<details>
-<summary>Click to reveal answer</summary>
+
+(I can't add a spoiler tag so try not to scroll down immediately)
  
 There are a few different ways to do this, but here's what I came up with:
  
@@ -289,8 +288,7 @@ digit = parseAndFilter charToInt
 compassFromString :: String -> Maybe (Compass, String)
 compassFromString = parseAndFilter parseCompass
 ```
- 
-</details>
+
  
 ## Cleaning Up
  
