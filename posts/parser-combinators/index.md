@@ -785,5 +785,6 @@ expression = chainl1 term (Add <$ token (exact '+'))
 term :: Parser Expression
 term = chainl1 atom (Mul <$ token (exact '*'))
 ```
- 
+
+Thanks for reading! :) Please let me know if you can think of any improvements.
  
