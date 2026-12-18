@@ -4,7 +4,7 @@ authors: [bristermitten]
 tags: [tutorial, haskell, functional-programming, parsers]
 ---
 
-_This is a mirror of the post on my [personal blog](https://blog.bristermitten.me/a-modern-introduction-to-parser-combinators-in-haskell/)
+_This is a mirror of the post on my [personal blog](https://blog.bristermitten.me/a-modern-introduction-to-parser-combinators-in-haskell/)_
 
 # A modern introduction to Parser Combinators in Haskell
  
